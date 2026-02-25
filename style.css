@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(40, 42, 54);
+}
+
+section{
+    display: flex;
+}
+
+#descricao{
+    font: 25px normal Arial;
+    line-height: 20px;
+    width: 100px;
+    color: rgb(253, 123, 236);
+}
+
+#contador{
+    font: 25px normal Arial;
+    height: 20px;
+    line-height: 73px;
+    flex-wrap: wrap;
+    color: rgb(80, 250, 123);
+}
+
+#botao{
+    font: 25px normal Arial;
+    background-color: rgb(121, 36, 170);
+    height: 200px;
+    width: 200px;
+    text-align: center;
+    line-height: 200px;
+    border-radius: 20px;
+    color: white;
+}
